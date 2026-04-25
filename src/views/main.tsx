@@ -92,7 +92,7 @@ const App: React.FC = () => {
 		return () => window.removeEventListener('beforeunload', handleBeforeUnload)
 	}, [modelUuid, aiModel, video])
 
-	const fetchVideoMetadata = (videoId: string): void => {
+	const fetchVideoMetadata = (videoId: number): void => {
 		setFetching(true)
 		const serverUrl = process.env?.REACT_APP_SERVER_URL
 
@@ -229,7 +229,7 @@ const App: React.FC = () => {
 			.catch((error) => console.error(error))
 	}
 
-	const step1ConfirmHandler = (videoId: string): void => {
+	const step1ConfirmHandler = (videoId: number): void => {
 		fetchVideoMetadata(videoId)
 	}
 

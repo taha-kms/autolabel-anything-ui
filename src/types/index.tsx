@@ -19,8 +19,18 @@ export interface Video {
 	objects: VideoObject[]
 }
 
+export interface VideoThumbnail {
+	image_base64: string
+	height: number
+	width: number
+}
+
 export interface SelectedVideo {
-	video_id: string
+	video_id: number
+	video_name: string
+	created_at: string
+	status: string
+	thumbnail?: VideoThumbnail | null
 }
 
 export interface Websocket {

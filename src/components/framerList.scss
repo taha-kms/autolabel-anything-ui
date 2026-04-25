@@ -31,6 +31,11 @@
 				border: 2px dotted green;
 			}
 
+			&.content-item--disabled {
+				cursor: not-allowed;
+				opacity: 0.6;
+			}
+
 			&:hover {
 				opacity: 0.7;
 			}
@@ -39,6 +44,21 @@
 				border-radius: 8px;
 				max-width: 50%;
 				height: auto
+			}
+
+			&__placeholder {
+				align-items: center;
+				background: rgb(26, 28, 31);
+				border: 1px solid rgb(51, 65, 85);
+				border-radius: 8px;
+				color: rgb(148, 163, 184);
+				display: flex;
+				font-size: 12px;
+				height: 72px;
+				justify-content: center;
+				max-width: 50%;
+				min-width: 120px;
+				padding: 0 12px;
 			}
 		}
 	}
