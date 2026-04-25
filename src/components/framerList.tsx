@@ -164,7 +164,7 @@ const FramerList: React.FC<FramerListProps> = ({ setAiModel, setScale, aiModel, 
 				<input ref={fileInputRef} type="file" accept=".mp4,.avi,.mov,.mkv,video/*" className="hidden" onChange={handleUploadVideo} />
 				<Search onSearch={onSearch} value={filterText} />
 				<VideoSettings setAiModel={setAiModel} setScale={setScale} aiModel={aiModel} scale={scale} onSearch={onSearch} value={filterText} />
-				<div className="flex gap-3">
+				<div className="frames__actions">
 					<Button text="Add Video" onClick={triggerUpload} loading={uploading} disabled={deleting} />
 					<Button
 						text="Delete"
